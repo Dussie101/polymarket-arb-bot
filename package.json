@@ -1,0 +1,22 @@
+{
+  "name": "polymarket-arb-bot",
+  "version": "1.0.0",
+  "description": "Polymarket sum-to-one arbitrage bot with paper trading",
+  "main": "dist/main.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/main.js",
+    "paper": "node dist/main.js",
+    "live": "node dist/main.js --live"
+  },
+  "engines": {
+    "node": ">=16"
+  },
+  "dependencies": {
+    "dotenv": "^16.3.1",
+    "ethers": "^5.7.2"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}
